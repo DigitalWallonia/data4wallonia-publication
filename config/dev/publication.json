@@ -72,19 +72,19 @@
       }
     },
 	{
-    "urlref": "/DCAT-AP/releases/3.0.1",
+    "urlref": "/DCAT-AP-WAL/releases/3.0.1",
     "repository": "git@github.com:DigitalWallonia/data4wallonia-thema.git",
 	"branchtag": "ReSpecCV",
-    "name": "dcat-ap",
-    "filename": "config/dcat-ap.json",
+    "name": "dcat-ap-wal",
+    "filename": "config/dcat-ap-wal.json",
     "navigation": {
-      "prev": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/"
+      "prev": "https://digitalwallonia.github.io/DCAT-AP-WAL/releases/3.0.1/"
     },
     "private": true,
     "examples": false,
     "contextgenerator": {
       "parameters": "-c -l label"
     },
-    "dummy": 1
+    "dummy": 2
   }
  ]
