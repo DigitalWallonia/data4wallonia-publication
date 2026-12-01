@@ -85,6 +85,6 @@
     "contextgenerator": {
       "parameters": "-c -l label"
     },
-    "dummy": 3
+    "dummy": 4
   }
  ]
